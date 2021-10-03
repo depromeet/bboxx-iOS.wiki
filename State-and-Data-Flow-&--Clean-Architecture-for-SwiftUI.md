@@ -1,4 +1,8 @@
-**BBOXX iOS 아키텍쳐**: [Clean Architecture for SwiftUI](https://nalexn.github.io/clean-architecture-swiftui/)
+> _writer: 이근나_  
+> **의견/피드백은 [issue](https://github.com/depromeet/bboxx-iOS/issues/4) 에 코멘트로 달아주세요!! 🤓🤓**
+
+# **BBOXX iOS 아키텍쳐** 
+[Clean Architecture for SwiftUI](https://nalexn.github.io/clean-architecture-swiftui/)
 
 Clean Swift(VIP)를 염두한 _**SwiftUI를 위한 Clean Architecture**_ 입니다.
 
@@ -6,7 +10,7 @@ Clean Swift(VIP)를 염두한 _**SwiftUI를 위한 Clean Architecture**_ 입니�
 
 * SwiftUI의 State and Data Flow 👉🏻 [State and Data Flow - Apple Developer Documentation](https://developer.apple.com/documentation/swiftui/state-and-data-flow)
 
-* BBOXX-iOS의 Flow  
+* **BBOXX-iOS의 Flow**  
   ✔️ 3개의 레이어  
     ① Presentation layer   
     ② Business Logic layer   
